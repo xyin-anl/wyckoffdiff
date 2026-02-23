@@ -1,8 +1,10 @@
 .idea/
 wyckoff_gen.egg-info
 *__pycache__
+.venv/
 checkpoints/
 logs/
+.loglogin
 
 # data -- include the README but ignore everything else
 data/*
